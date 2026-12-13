@@ -1,0 +1,11 @@
+{
+  "name": "remote-c2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "zero-dependency control server and panel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js 8080"
+  },
+  "dependencies": {}
+}
